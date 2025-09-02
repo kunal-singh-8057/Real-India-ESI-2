@@ -1,0 +1,48 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+.nav
+{
+    display: flex;
+    align-items: center;
+    margin-top: 2%;
+}
+
+.nav h1 
+{
+    margin-left: 5%;
+    color: rgba(2, 166, 220, 1);
+}
+
+.d1 
+{
+    margin-left: 15%;
+}
+
+.navl
+{
+    margin-left: 35%;
+    text-decoration: none;
+    color: black;
+
+}
+
+.navl:hover
+{
+    color: rgba(2, 166, 220, 1);
+}
+
+.navll
+{
+    margin-left: 31%;
+    text-decoration: none;
+    color: white;
+    background-color: rgba(2, 166, 220, 1);
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+}
+

@@ -1,0 +1,47 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+.blogsets
+{
+   display: flex;
+   align-items: center;
+}
+
+.bset{
+    width: 15%;
+    margin-top: 5%;
+    height: 35vh;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 5%;
+}
+
+.img16
+{
+    width: 15%;
+    position: absolute;
+}
+
+.bset h3 
+{
+margin-top: 10%;
+position: absolute;
+margin-left: 3%;
+}
+
+.btn10
+{
+    text-decoration: none;
+    background-color: rgba(2, 166, 220, 1);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin-top: 11%;
+    position: absolute;
+    margin-left: 3%;
+
+}

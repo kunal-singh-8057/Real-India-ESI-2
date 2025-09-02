@@ -1,0 +1,60 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+
+.msets
+{
+    display: flex;
+    align-items: center;
+    margin-top: 5%;
+}
+
+.cards{
+border: 1px solid black;
+width: 20%;
+height: 55vh;
+border-radius: 5px;
+margin-left: 5%;
+}
+
+
+.cards h1 
+{
+    margin-left: 35%;
+}
+
+.de 
+{
+    margin-left: 5%;
+}
+
+
+.time
+{
+    margin-left: 65%;
+    margin-top: -12%;
+
+}
+
+.imgs
+{
+    width: 100%;
+}
+
+.btn9
+{
+    background-color: rgba(2, 166, 220, 1);
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-family: "Poppins", serif;
+    font-weight: 500;
+    font-style: normal;
+    color: white;
+    margin-left: 4%;
+    text-decoration: none;
+    position: absolute;
+}

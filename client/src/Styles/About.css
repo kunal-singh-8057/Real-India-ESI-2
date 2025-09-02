@@ -1,0 +1,173 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+.s2
+{
+    font-family: "Poppins", serif;
+    font-weight: 500;
+    font-style: normal;
+    margin-top: 10%;
+    margin-left: 5%;
+    font-size: 25px;
+}
+
+
+
+.p2
+{
+   font-size: 15px;
+   color: rgba(89, 89, 89, 1);
+   margin-left: 45%;
+   margin-top: -12%;
+}
+
+.btn3
+{
+    border: none;
+    border-radius: 5px;
+    background-color: rgba(2, 166, 220, 1);
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 15px;
+    margin-left: 45%;
+    margin-top: 2%;
+    position: absolute;
+}
+
+.img4 
+{
+    width: 35%;
+    margin-left: 64.5%;
+    margin-top: 10%;
+}
+
+.img3
+{
+    width: 35%;
+    margin-left: 62%;
+    margin-top: -35%;
+}
+
+.s5
+{
+    display: flex;
+    align-items: center;
+    margin-top: -35%;
+    margin-left: 5%;
+}
+
+.s5 h1
+{
+    background-color: rgba(249, 165, 38, 1);
+    filter: blur(0.5px);
+    border-radius: 50%;
+    padding: 5px 10px;
+    font-family: "Poppins", serif;
+    font-weight: 500;
+    font-style: normal;
+    color: white;
+  
+}
+
+.s5 h2
+{
+    margin-left: 3%;
+    font-size: 30px;
+    font-family: "Poppins", serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.s5 p 
+{
+    font-family: "Poppins", serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 15px;
+    position: absolute;
+    margin-top: 10%;
+    margin-left: 6%;
+}
+
+.s6
+{
+    display: flex;
+    align-items: center;
+    margin-top: 10%;
+    margin-left: 5%;
+}
+
+
+.s6 h1 
+{
+background-color: rgba(38, 249, 59, 1);
+filter: blur(0.5px);
+border-radius: 50%;
+padding: 5px 10px;
+font-family: "Poppins", serif;
+font-weight: 500;
+font-style: normal;
+color: white;
+}
+
+.s6 h2 
+{
+    margin-left: 3%;
+    font-size: 30px;
+    font-family: "Poppins", serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.s6 p
+{
+    font-family: "Poppins", serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 15px;
+    position: absolute;
+    margin-top: 10%;
+    margin-left: 6%;
+}
+
+.s7
+{
+    display: flex;
+    align-items: center;
+    margin-top: 10%;
+    margin-left: 5%;
+}
+
+.s7 h1 
+{
+ background-color: rgba(38, 249, 186, 1);
+filter: blur(0.5px);
+border-radius: 50%;
+padding: 5px 10px;
+font-family: "Poppins", serif;
+font-weight: 500;
+font-style: normal;
+color: white;
+}
+
+.s7 h2 {
+    margin-left: 3%;
+    font-size: 30px;
+    font-family: "Poppins", serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.s7 p{
+    font-family: "Poppins", serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 15px;
+    position: absolute;
+    margin-top: 10%;
+    margin-left: 6%;
+}
